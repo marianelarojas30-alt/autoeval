@@ -1,5 +1,11 @@
 # autoeval
 
+![autoeval — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — A **deterministic** self-check gate: a claim is approved only if its evidence proves it. 17/17 tests, 8 red-team cases. Built to EU AI Act Art. 15 / Annex IV and mapped to OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured.
+
+
 Before an agent's action is allowed, it is checked against rules here. It fails closed: with no
 rules, or if no critical rule actually passes, the action is **rejected** — nothing is approved
 blindly. Its core defense against self-deception: a claim ("the tests pass", "only these
